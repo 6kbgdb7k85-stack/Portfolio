@@ -16,11 +16,12 @@ import {
 } from "@mui/material";
 import handleLinkClick from "../../common/utils/handleLinkClick";
 import { EMAIL, GITHUB_URL, LINKEDIN_URL } from "../../common/constants";
+import CardHeaderWrapper from "../../common/components/CardHeaderWrapper";
 
 export default function ContactCard() {
   return (
     <Card>
-      <CardHeader title="Contact" />
+      <CardHeaderWrapper title={"Contact"}/>
       <CardContent>
         <Stack direction={"row"}>
           <Phone fontSize="small"/>

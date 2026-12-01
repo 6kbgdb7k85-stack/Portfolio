@@ -7,7 +7,7 @@ export default function Projects() {
     <>
       <Grid container spacing={1}>
         {PROJECTS.map((project) => (
-          <Grid key={`${project.name}-card`} size={{xs:12,md:4}}>
+          <Grid key={`${project.name}-card`} size={{xs:12,md:6,lg:4}}>
             <ProjectCard project={project} />
           </Grid>
         ))}

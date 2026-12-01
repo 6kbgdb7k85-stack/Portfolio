@@ -1,10 +1,11 @@
 import { Card, CardContent, CardHeader, Chip, Grid } from "@mui/material";
 import { SKILL_LIST } from "../../common/constants";
+import CardHeaderWrapper from "../../common/components/CardHeaderWrapper";
 
 export default function ExpertiseCard() {
   return (
     <Card>
-      <CardHeader title="Key Skills" />
+      <CardHeaderWrapper title="Key Skills" />
       <CardContent sx={{padding:"8px !important"}}>
         <Grid container spacing={1}>
           {SKILL_LIST.map((skill) => (

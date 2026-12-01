@@ -46,9 +46,9 @@ function App() {
           </IconButton>
           <Box sx={{flexGrow:1, textAlign:"center"}}>
             <Typography
-            variant="h2"
+            variant="h3"
             component={"span"}
-            sx={{ ":hover": { cursor: "pointer" } }}
+            sx={{ ":hover": { cursor: "pointer" }, fontFamily:"Bruno Ace" }}
             onClick={() => navigate("/")}
           >
             Nathan Baggs
@@ -79,7 +79,7 @@ function App() {
         <Typography
           align="center"
           variant="h6"
-          sx={{ color: palette.primary.contrastText }}
+          sx={{ color: palette.primary.contrastText, fontFamily:"Bruno Ace" }}
         >
           &copy; 2026 Nathan Baggs
         </Typography>
