@@ -10,8 +10,8 @@ const themeOptions = {
       main: '#5c6bc0',
     },
     background: {
-      default: "#c7c7c7",
-      paper: "#9e9e9e",
+      default: "#9e9e9e",
+      paper: "#AEB4B9",
     },
   },
 };
