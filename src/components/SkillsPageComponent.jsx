@@ -12,7 +12,7 @@ export default function SkillsPageComponent(){
                 </Card>
             </Grid>
             <Grid size={{xs:12,sm:4}}>
-                <Card>
+                <Card sx={{height:"100%"}}>
                     <CardHeader title={"Frontend"}/>
                     <CardContent>
                         <ul>
@@ -27,7 +27,7 @@ export default function SkillsPageComponent(){
                 </Card>
             </Grid>
             <Grid size={{xs:12,sm:4}}>
-                <Card>
+                <Card sx={{height:"100%"}}>
                     <CardHeader title={"Backend and APIs"}/>
                     <CardContent>
                         <ul>
@@ -40,7 +40,7 @@ export default function SkillsPageComponent(){
                 </Card>
             </Grid>
             <Grid size={{xs:12,sm:4}}>
-                <Card>
+                <Card sx={{height:"100%"}}>
                     <CardHeader title={"Tools and Practices"}/>
                     <CardContent>
                         <ul>
