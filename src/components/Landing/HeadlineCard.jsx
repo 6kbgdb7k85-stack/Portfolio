@@ -1,12 +1,12 @@
 import { Card, CardContent, CardMedia, Typography } from "@mui/material";
-import image from "/src/assets/self-with-delorean.jpeg";
+import image from "/src/assets/DeloreanPic.png";
 
 export default function HeadlineCard() {
   return (
     <Card sx={{ height: "100%", display:"flex",flexDirection: "column", }}>
       <CardMedia
         component={"img"}
-        sx={{ height: "15rem", objectPosition: "50% 50%" }}
+        sx={{ height: "15rem", objectPosition:"50% 50%"}}
         image={image}
         title="Nathan image"
       />
@@ -20,10 +20,10 @@ export default function HeadlineCard() {
           pt:"0 !important"
         }}
       >
-        <Typography variant="h5">
+        <Typography sx={{fontFamily:"Bruno Ace"}} variant="h5">
           Senior Software Engineer
         </Typography>
-        <Typography variant="h5">
+        <Typography sx={{fontFamily:"Bruno Ace"}} variant="h5">
           Full Stack Development
         </Typography>
       </CardContent>

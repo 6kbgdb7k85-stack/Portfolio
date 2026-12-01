@@ -8,7 +8,7 @@ export default function ResumePageComponent() {
   return (
     <>
       <Toolbar>
-        <Typography variant="h5" align="center" color="secondary" sx={{flexGrow:1}}>
+        <Typography variant="h5" align="center" color="secondary" sx={{flexGrow:1, fontFamily:"Bruno Ace"}}>
         SENIOR SOFTWARE ENGINEER | FULL-STACK DEVELOPMENT
       </Typography>
         <IconButton

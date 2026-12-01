@@ -9,13 +9,14 @@ import {
 } from "@mui/material";
 import { useState } from "react";
 import { useNavigate } from "react-router";
+import CardHeaderWrapper from "../../common/components/CardHeaderWrapper";
 
 export default function AboutCard() {
   const navigate = useNavigate();
 
   return (
     <Card sx={{height:"100%", display:"flex", flexDirection:"column"}}>
-      <CardHeader title="About" />
+      <CardHeaderWrapper title="About" />
       <CardContent sx={{ textIndent: "2rem", flexGrow:1 }}>
         <Typography variant="body1" component="p">
           Before I could talk, I learned how to make a computer respond to my

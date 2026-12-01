@@ -20,6 +20,7 @@ import {
 } from "@mui/material";
 import handleLinkClick from "../../common/utils/handleLinkClick";
 import classifySkills from "../../common/utils/classifySkills";
+import CardHeaderWrapper from "../../common/components/CardHeaderWrapper";
 
 export default function ProjectCard({ project }) {
   const { name, description, stack, link, github, demoCreds } = project;
@@ -39,8 +40,8 @@ export default function ProjectCard({ project }) {
           alignItems: "stretch",
         }}
       >
-        <CardHeader title={name} sx={{ pb: ".5rem", pt: ".5rem" }} />
-        <CardContent sx={{ pt: ".5rem", flexGrow: 1 }}>
+        <CardHeaderWrapper title={name} />
+        <CardContent sx={{ pt: ".25rem", flexGrow: 1 }}>
           <Typography variant="body1">
             {description}{" "}
             {demoCreds &&
