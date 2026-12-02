@@ -1,11 +1,12 @@
 import { Card, CardContent, CardHeader, Grid, Typography } from "@mui/material";
+import CardHeaderWrapper from "../common/components/CardHeaderWrapper";
 
 export default function SkillsPageComponent(){
     return (
         <Grid container spacing={1}>
             <Grid size={12}>
                 <Card>
-                    <CardHeader title={"Full Stack Development"}/>
+                    <CardHeaderWrapper title={"Full Stack Development"}/>
                     <CardContent>
                         <Typography variant="body1"><strong>Languages: </strong>JavaScript, TypeScript, Python, SQL</Typography>
                     </CardContent>
@@ -13,7 +14,7 @@ export default function SkillsPageComponent(){
             </Grid>
             <Grid size={{xs:12,sm:4}}>
                 <Card sx={{height:"100%"}}>
-                    <CardHeader title={"Frontend"}/>
+                    <CardHeaderWrapper title={"Frontend"}/>
                     <CardContent>
                         <ul>
                             <li><Typography variant="body1">React.js</Typography></li>
@@ -28,7 +29,7 @@ export default function SkillsPageComponent(){
             </Grid>
             <Grid size={{xs:12,sm:4}}>
                 <Card sx={{height:"100%"}}>
-                    <CardHeader title={"Backend and APIs"}/>
+                    <CardHeaderWrapper title={"Backend and APIs"}/>
                     <CardContent>
                         <ul>
                             <li><Typography variant="body1">Flask</Typography></li>
@@ -41,7 +42,7 @@ export default function SkillsPageComponent(){
             </Grid>
             <Grid size={{xs:12,sm:4}}>
                 <Card sx={{height:"100%"}}>
-                    <CardHeader title={"Tools and Practices"}/>
+                    <CardHeaderWrapper title={"Tools and Practices"}/>
                     <CardContent>
                         <ul>
                             <li><Typography variant="body1">Git</Typography></li>

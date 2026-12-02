@@ -1,6 +1,6 @@
 import resume from "/src/assets/Nathan_Baggs_Resume.pdf";
 
-export const SKILL_LIST = ["Javascript", "React", "Python", "Flask"];
+export const SKILL_LIST = ["JavaScript", "React", "Python", "Flask"];
 
 export const LINKEDIN_URL = "https://www.linkedin.com/in/nathanbaggs/";
 
