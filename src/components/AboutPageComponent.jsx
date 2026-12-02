@@ -1,8 +1,8 @@
-import { Stack, Typography } from "@mui/material";
+import { Card, Paper, Stack, Typography } from "@mui/material";
 
 export default function AboutPage() {
   return (
-    <>
+    <Paper sx={{padding:'.5rem'}}>
       <Stack spacing={2} sx={{ textIndent: "2rem" }}>
         <Typography variant="body1" component="p">
           Before I could talk, I learned how to make a computer respond to my
@@ -28,6 +28,6 @@ export default function AboutPage() {
           challenge... while still holding out hope for a hover conversion.
         </Typography>
       </Stack>
-    </>
+    </Paper>
   );
 }
