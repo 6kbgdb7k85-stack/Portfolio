@@ -1,12 +1,12 @@
 import { Download } from "@mui/icons-material";
-import { IconButton, Link, Stack, Toolbar, Typography } from "@mui/material";
+import { IconButton, Link, Paper, Stack, Toolbar, Typography } from "@mui/material";
 import ResumeHeaderComponent from "./ResumeHeaderComponent";
 import downloadFile from "../../common/utils/downloadFile";
 import { EMAIL, RESUME, RESUME_NAME } from "../../common/constants";
 
 export default function ResumePageComponent() {
   return (
-    <>
+    <Paper sx={{padding:".5rem"}}>
       <Toolbar>
         <Typography variant="h5" align="center" color="secondary" sx={{flexGrow:1, fontFamily:"Bruno Ace"}}>
         SENIOR SOFTWARE ENGINEER | FULL-STACK DEVELOPMENT
@@ -222,6 +222,6 @@ export default function ResumePageComponent() {
         Restoring a 1981 DeLorean; travel and cultural exploration; video game
         mechanics and design.
       </Typography>
-    </>
+    </Paper>
   );
 }
