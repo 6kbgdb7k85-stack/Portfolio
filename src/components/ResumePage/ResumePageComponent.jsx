@@ -258,8 +258,7 @@ export default function ResumePageComponent() {
         </Typography>
         <ResumeHeaderComponent title={"ADDITIONAL INTERESTS"} />
         <Typography variant="body1">
-          Restoring a 1981 DeLorean; travel and cultural exploration; video game
-          mechanics and design.
+          Restoring a 1981 DeLorean; travel; video games, and design thereof.
         </Typography>
       </CardContent>
     </Card>
