@@ -29,7 +29,7 @@ export const PROJECTS = [
     name: "QuickWeather",
     description:
       "City-based weather app in React featuring current weather conditions and a five-day forecast using OpenMeteo API.",
-    stack: ["React", "Javascript", "Material UI"],
+    stack: ["React", "JavaScript", "Material UI"],
     link: "https://quickweather-t6eq.onrender.com",
     github: "https://github.com/6kbgdb7k85-stack/QuickWeather",
     top: 1,
@@ -39,7 +39,7 @@ export const PROJECTS = [
     description: "A platform for managing DIY projects.",
     stack: [
       "React",
-      "Javascript",
+      "JavaScript",
       "Flask",
       "Python",
       "SQLAlchemy",
@@ -56,7 +56,7 @@ export const PROJECTS = [
     description: "A platform for sharing and storing recipes.",
     stack: [
       "React",
-      "Javascript",
+      "JavaScript",
       "Flask",
       "Python",
       "SQLAlchemy",
