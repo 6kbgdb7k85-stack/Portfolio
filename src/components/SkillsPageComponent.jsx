@@ -48,13 +48,13 @@ export default function SkillsPageComponent(){
                     <CardHeaderWrapper title={"Tools and Practices"}/>
                     <CardContent>
                         <ul>
+                            <li><Typography variant="body1">AccelQ functional test automation</Typography></li>
                             <li><Typography variant="body1">Git</Typography></li>
                             <li><Typography variant="body1">GitHub</Typography></li>
-                            <li><Typography variant="body1">Debugging</Typography></li>
-                            <li><Typography variant="body1">Code Review</Typography></li>
                             <li><Typography variant="body1">Agile Software Development</Typography></li>
-                            <li><Typography variant="body1">AccelQ functional test automation</Typography></li>
-                            <li><Typography variant="body1">WCAG</Typography></li>
+                            <li><Typography variant="body1">WCAG Accessibility Standards</Typography></li>
+                            <li><Typography variant="body1">Code Review</Typography></li>
+                            <li><Typography variant="body1">Debugging</Typography></li>
                             <li><Typography variant="body1">Report Automation</Typography></li>
                         </ul>
                     </CardContent>
