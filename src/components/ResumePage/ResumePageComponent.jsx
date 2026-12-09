@@ -2,6 +2,7 @@ import { Download } from "@mui/icons-material";
 import {
   Card,
   CardContent,
+  CardHeader,
   IconButton,
   Link,
   Paper,
@@ -15,26 +16,29 @@ import { EMAIL, RESUME, RESUME_NAME } from "../../common/constants";
 
 export default function ResumePageComponent() {
   return (
-    <Card sx={{ padding: ".5rem" }}>
-      <CardContent>
-        <Toolbar>
-          <Typography
-            variant="h5"
-            align="center"
-            color="secondary"
-            sx={{ flexGrow: 1, fontFamily: "Bruno Ace" }}
-          >
-            SENIOR SOFTWARE ENGINEER | FULL-STACK DEVELOPMENT
-          </Typography>
-          <IconButton
-            color="inherit"
-            sx={{ ml: "auto" }}
-            onClick={() => downloadFile(RESUME, RESUME_NAME)}
-          >
-            <Download />
-          </IconButton>
-        </Toolbar>
-
+    <Card>
+      <CardHeader sx={{pb:"0"}}
+        title={
+          <div style={{display:"flex", flexDirection:"row"}}>
+            <Typography
+              variant="h5"
+              align="center"
+              color="secondary"
+              sx={{ flexGrow: 1, fontFamily: "Bruno Ace" }}
+            >
+              SENIOR SOFTWARE ENGINEER | FULL-STACK DEVELOPMENT
+            </Typography>
+            <IconButton
+              color="inherit"
+              sx={{ ml: "auto", padding:"0" }}
+              onClick={() => downloadFile(RESUME, RESUME_NAME)}
+            >
+              <Download />
+            </IconButton>
+          </div>
+        }
+      ></CardHeader>
+      <CardContent sx={{ pt: "0" }}>
         <Typography variant="body1" align="center">
           (804) 687-5911 | <Link href={`mailto: ${EMAIL}`}>{EMAIL}</Link> |
           Charlotte, NC 28214 |{" "}
@@ -44,29 +48,24 @@ export default function ResumePageComponent() {
         </Typography>
         <ResumeHeaderComponent title={"PROFESSIONAL SUMMARY"} />
         <Typography variant="body1">
-          Senior Software Engineer with a decade of experience in enterprise
-          technology and financial-services environments, including internal web
-          platforms, front-end development, functional testing, and application
-          support. Experience reviewing technology solutions, developing and
-          debugging web applications, and automating functional tests with
-          AccelQ. Full-stack development background spanning JavaScript,
-          TypeScript, Python, SQL, React, Angular, and Flask.
+          Proven full-stack development capabilities with a decade of experience as a Senior Software Engineer in enterprise technology and financial-services environments, including internal web platforms, front-end development, functional testing, and application support. Experience reviewing technology solutions, developing and debugging web applications, and automating functional tests.
         </Typography>
         <ResumeHeaderComponent title={"TECHNICAL SKILLS"} />
         <Typography variant="body1">
           <strong style={{ fontSize: 18 }}>Languages:</strong> JavaScript,
-          TypeScript, Python, SQL
+          TypeScript, Python, SQL, HTML5, CSS3
         </Typography>
         <Typography variant="body1">
-          <strong>Frontend:</strong> React.js, Angular, HTML5, CSS3, Material UI
+          <strong>Frontend:</strong> React.js, DOM, Web Applications, Angular,
+          Material UI, Bootstrap
         </Typography>
         <Typography variant="body1">
-          <strong>Backend & APIs:</strong> Flask, RESTful APIs, databases, Ruby
-          on Rails
+          <strong>Backend & APIs:</strong> Flask, RESTful APIs, PostgreSQL,
+          SQLAlchemy, Marshmallow, Databases, Ruby on Rails
         </Typography>
         <Typography variant="body1">
-          <strong>Tools & Practices:</strong> Git, GitHub, Bootstrap, AccelQ
-          functional test automation, WCAG
+          <strong>Tools & Practices:</strong> AccelQ functional test automation,
+          Git, GitHub, Agile Software Development, WCAG
         </Typography>
         <ResumeHeaderComponent title={"EXPERIENCE"} />
         <Typography variant="body1">
@@ -76,28 +75,22 @@ export default function ResumePageComponent() {
         <ul>
           <li>
             <Typography variant="body1">
-              Developed, maintained, and supported internal web platforms for
-              mission-critical loan-approval workflows, strengthening
-              operational efficiency, security, and risk assessment.
+              Developed, maintained, and supported internal web platforms that enhance loan-approval workflows, and strengthen operational efficiency, security, accountability, and risk assessment.
             </Typography>
           </li>
           <li>
             <Typography variant="body1">
-              Designed, built, and documented scalable enterprise front-end
-              solutions while independently diagnosing and resolving complex
-              application defects efficiently, minimizing workflow disruptions.
+              Designed, built, and documented scalable enterprise front-end solutions; diagnosed and resolved complex application defects efficiently; minimized workflow disruptions.
             </Typography>
           </li>
           <li>
             <Typography variant="body1">
-              Evaluated enterprise technology solutions against strategic and
-              tactical goals to guide technical decision-making.
+              Evaluated enterprise technology solutions against strategic and tactical business objectives.
             </Typography>
           </li>
           <li>
             <Typography variant="body1">
-              Automated functional testing with AccelQ and assisted colleagues
-              with debugging, accelerating release and testing workflows.
+              Automated functional testing using AccelQ to support software quality and testing workflows.
             </Typography>
           </li>
         </ul>
@@ -108,16 +101,7 @@ export default function ResumePageComponent() {
         <ul>
           <li>
             <Typography variant="body1">
-              Contracted to Wells Fargo. Collaborated with client engineering
-              teams to build, troubleshoot, and maintain financial-services web
-              applications.
-            </Typography>
-          </li>
-          <li>
-            <Typography variant="body1">
-              Earned a full-time position at Wells Fargo through strong
-              technical performance, effective problem resolution and consistent
-              delivery of quality work.{" "}
+              Collaborated with company and client engineering teams to build, troubleshoot, and maintain web applications for a client in the financial-services industry.
             </Typography>
           </li>
         </ul>
@@ -128,17 +112,12 @@ export default function ResumePageComponent() {
         <ul>
           <li>
             <Typography variant="body1">
-              Partnered with the CEO of a 3-year-old apparel company to launch
-              its first e-commerce platform, supporting thousands of custom
-              garment variations and generating first month sales three times
-              higher than the company’s previous monthly record.
+              Partnered with the CEO of a clothing-industry startup to launch its first e-commerce platform that supported thousands of custom garment variations and drove a threefold increase in monthly sales.
             </Typography>
           </li>
           <li>
             <Typography variant="body1">
-              Designed and built the company’s first relational database
-              centralizing customer profiles, custom measurements, and order
-              histories into a unified data source.
+              Designed and built the company’s first database centralizing customer profiles and order histories into a unified data source.
             </Typography>
           </li>
         </ul>
@@ -254,11 +233,12 @@ export default function ResumePageComponent() {
           — Central Piedmont Community College
         </Typography>
         <Typography variant="body2">
-          Simulation and Game Development | 2010–2013
+          Simulation and Game Development | plus two certificates | 2010–2013
         </Typography>
         <ResumeHeaderComponent title={"ADDITIONAL INTERESTS"} />
         <Typography variant="body1">
-          Restoring a 1981 DeLorean; travel; video games, and design thereof.
+          Restoring a 1981 DeLorean; travel and cultural exploration; video game
+          mechanics and design.
         </Typography>
       </CardContent>
     </Card>
