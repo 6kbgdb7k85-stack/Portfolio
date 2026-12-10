@@ -17,9 +17,10 @@ import { EMAIL, RESUME, RESUME_NAME } from "../../common/constants";
 export default function ResumePageComponent() {
   return (
     <Card>
-      <CardHeader sx={{pb:"0"}}
+      <CardHeader
+        sx={{ pb: "0" }}
         title={
-          <div style={{display:"flex", flexDirection:"row"}}>
+          <div style={{ display: "flex", flexDirection: "row" }}>
             <Typography
               variant="h5"
               align="center"
@@ -30,7 +31,7 @@ export default function ResumePageComponent() {
             </Typography>
             <IconButton
               color="inherit"
-              sx={{ ml: "auto", padding:"0" }}
+              sx={{ ml: "auto", padding: "0" }}
               onClick={() => downloadFile(RESUME, RESUME_NAME)}
             >
               <Download />
@@ -48,16 +49,21 @@ export default function ResumePageComponent() {
         </Typography>
         <ResumeHeaderComponent title={"PROFESSIONAL SUMMARY"} />
         <Typography variant="body1">
-          Proven full-stack development capabilities with a decade of experience as a Senior Software Engineer in enterprise technology and financial-services environments, including internal web platforms, front-end development, functional testing, and application support. Experience reviewing technology solutions, developing and debugging web applications, and automating functional tests.
+          Proven full-stack development capabilities with a decade of experience
+          as a Senior Software Engineer in enterprise technology and
+          financial-services environments, including internal web platforms,
+          front-end development, functional testing, and application support.
+          Experience reviewing technology solutions, developing and debugging
+          web applications, and automating functional tests.
         </Typography>
         <ResumeHeaderComponent title={"TECHNICAL SKILLS"} />
         <Typography variant="body1">
           <strong style={{ fontSize: 18 }}>Languages:</strong> JavaScript,
-          TypeScript, Python, SQL, HTML5, CSS3
+          TypeScript, Python, SQL, HTML, CSS
         </Typography>
         <Typography variant="body1">
-          <strong>Frontend:</strong> React.js, DOM, Web Applications, Angular,
-          Material UI, Bootstrap
+          <strong>Frontend:</strong> React.js, Angular, APIs, DOM, Material UI,
+          Bootstrap, Web Applications
         </Typography>
         <Typography variant="body1">
           <strong>Backend & APIs:</strong> Flask, RESTful APIs, PostgreSQL,
@@ -75,22 +81,28 @@ export default function ResumePageComponent() {
         <ul>
           <li>
             <Typography variant="body1">
-              Developed, maintained, and supported internal web platforms that enhance loan-approval workflows, and strengthen operational efficiency, security, accountability, and risk assessment.
+              Developed, maintained, and supported internal web platforms that
+              enhance loan-approval workflows, and strengthen operational
+              efficiency, security, accountability, and risk assessment.
             </Typography>
           </li>
           <li>
             <Typography variant="body1">
-              Designed, built, and documented scalable enterprise front-end solutions; diagnosed and resolved complex application defects efficiently; minimized workflow disruptions.
+              Designed, built, and documented scalable enterprise front-end
+              solutions; diagnosed and resolved complex application defects
+              efficiently; minimized workflow disruptions.
             </Typography>
           </li>
           <li>
             <Typography variant="body1">
-              Evaluated enterprise technology solutions against strategic and tactical business objectives.
+              Evaluated enterprise technology solutions against strategic and
+              tactical business objectives.
             </Typography>
           </li>
           <li>
             <Typography variant="body1">
-              Automated functional testing using AccelQ to support software quality and testing workflows.
+              Automated functional testing using AccelQ to support software
+              quality and testing workflows.
             </Typography>
           </li>
         </ul>
@@ -101,7 +113,9 @@ export default function ResumePageComponent() {
         <ul>
           <li>
             <Typography variant="body1">
-              Collaborated with company and client engineering teams to build, troubleshoot, and maintain web applications for a client in the financial-services industry.
+              Collaborated with company and client engineering teams to build,
+              troubleshoot, and maintain web applications for a client in the
+              financial-services industry.
             </Typography>
           </li>
         </ul>
@@ -112,12 +126,16 @@ export default function ResumePageComponent() {
         <ul>
           <li>
             <Typography variant="body1">
-              Partnered with the CEO of a clothing-industry startup to launch its first e-commerce platform that supported thousands of custom garment variations and drove a threefold increase in monthly sales.
+              Partnered with the CEO of a clothing-industry startup to launch
+              its first e-commerce platform that supported thousands of custom
+              garment variations and drove a threefold increase in monthly
+              sales.
             </Typography>
           </li>
           <li>
             <Typography variant="body1">
-              Designed and built the company’s first database centralizing customer profiles and order histories into a unified data source.
+              Designed and built the company’s first database centralizing
+              customer profiles and order histories into a unified data source.
             </Typography>
           </li>
         </ul>

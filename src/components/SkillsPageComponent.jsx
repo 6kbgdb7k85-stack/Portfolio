@@ -18,11 +18,12 @@ export default function SkillsPageComponent(){
                     <CardContent>
                         <ul>
                             <li><Typography variant="body1">React.js</Typography></li>
-                            <li><Typography variant="body1">DOM</Typography></li>
-                            <li><Typography variant="body1">Web Applications</Typography></li>
                             <li><Typography variant="body1">Angular</Typography></li>
+                            <li><Typography variant="body1">APIs</Typography></li>
+                            <li><Typography variant="body1">DOM</Typography></li>
                             <li><Typography variant="body1">Material UI</Typography></li>
                             <li><Typography variant="body1">Bootstrap</Typography></li>
+                            <li><Typography variant="body1">Web Applications</Typography></li>
                         </ul>
                     </CardContent>
                 </Card>
